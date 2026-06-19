@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Platform
+  - Confiner
+  - Item
+  - Boss
+  - Enemy
+  - Door1
+  - Target
+  - Bullet
+  - Flag
+  - Lemon
+  - PanelCollection
+  - NoticePanel1
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Wall
+  - Player
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background3
+    uniqueID: 669370577
+    locked: 0
+  - name: Background2
+    uniqueID: 543226499
+    locked: 0
+  - name: Background1
+    uniqueID: 2907871617
+    locked: 0
+  - name: Character
+    uniqueID: 504733647
+    locked: 0
+  - name: Enemy
+    uniqueID: 101841917
+    locked: 0
+  - name: Obstacle
+    uniqueID: 2906319027
+    locked: 0
+  - name: Player
+    uniqueID: 3691127189
+    locked: 0
+  - name: Foreground1
+    uniqueID: 1588121041
+    locked: 0
+  - name: Foreground2
+    uniqueID: 208540503
+    locked: 0
+  - name: Foreground3
+    uniqueID: 83366137
+    locked: 0
+  m_RenderingLayers:
+  - Default
